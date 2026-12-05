@@ -1,81 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:gravity="center"
-    android:orientation="vertical">
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
         android:padding="24dp">
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text=" @string/tp02_titre"
-        android:textColor="@color/tp02_vert_alamal"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        android:gravity="center_horizontal"
-        android:drawableStart="tp02_ic_poste"
-        android:drawablePadding="12dp" />
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/tp02_sous_titre"
-        android:textColor="@color/tp02_gris_texte"
-        android:textSize="18sp"/>
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/tp02_libelle_forfait"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        android:layout_marginTop="16dp"/>
-    <RadioGroup
-        android:id="@+id/grpForfait"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:checkedButton="@id/rad60" >
-        <RadioButton
-            android:id="@+id/rad30"
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp02_titre"
+            android:textColor="@color/tp02_vert_alamal"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center_horizontal"
+            android:drawableStart="@drawable/tp02_ic_poste"
+            android:drawablePadding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp02_sous_titre"
+            android:textColor="@color/tp02_gris_texte"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp02_libelle_forfait"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <RadioGroup
+            android:id="@+id/grpForfait"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/tp02_forfait_30"
-            android:textSize="20sp"/>
-        <RadioButton
-            android:id="@+id/rad60"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/tp02_forfait_60"
-            android:textSize="20sp"/>
-        <RadioButton
-            android:id="@+id/rad120"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/tp02_forfait_120"
-            android:textSize="20sp"/>
-    </RadioGroup>
+            android:checkedButton="@id/rad60">
+
+            <RadioButton
+                android:id="@+id/rad30"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tp02_forfait_30"
+                android:textSize="20sp" />
+
+            <RadioButton
+                android:id="@+id/rad60"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tp02_forfait_60"
+                android:textSize="20sp" />
+
+            <RadioButton
+                android:id="@+id/rad120"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tp02_forfait_120"
+                android:textSize="20sp" />
+        </RadioGroup>
+
         <CheckBox
             android:id="@+id/chkImpression"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text=" @string/tp02_impression"
-            android:textSize="20sp"/>
+            android:text="@string/tp02_impression"
+            android:textSize="20sp" />
+
         <Button
             android:id="@+id/btnDate"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/tp02_btn_date"
             android:textSize="18sp"
-            app:icon="@drawable/tp02_ic_calendrier"/>
+            app:icon="@drawable/tp02_ic_calendrier" />
+
         <TextView
             android:id="@+id/txtDate"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/tp02_aucune_date"
-            android:textSize="20sp"/>
+            android:textSize="20sp" />
+
         <Button
             android:id="@+id/btnReserver"
             android:layout_width="match_parent"
@@ -84,15 +94,16 @@
             android:text="@string/tp02_btn_reserver"
             android:textSize="20sp"
             android:backgroundTint="@color/tp02_orange_alamal"
-            app:icon = "@drawable/tp02_ic_reserver" />
+            app:icon="@drawable/tp02_ic_reserver" />
+
         <TextView
             android:id="@+id/txtInfo"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:gravity="center"
-            android:textColor=" @color/tp02_vert_fonce"
+            android:textColor="@color/tp02_vert_fonce"
             android:textSize="20sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
     </LinearLayout>
 </ScrollView>

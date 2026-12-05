@@ -4,4 +4,6 @@
     <string name="label_tp">Al Amal · TP</string>
     <string name="titre_cours">PLAYGROUND</string>
     <string name="titre_tp">MODE TP — choisissez votre TP</string>
+    <string name="string_tp02_impression">\@string/tp02_impression</string>
+    <string name="string_tp02_titre">\@string/tp02_titre</string>
 </resources>

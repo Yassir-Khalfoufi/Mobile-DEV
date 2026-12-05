@@ -1,5 +1,5 @@
 <resources>
-    <string name="s02_app_name">Al Amal S02</string>
+    <string name="s02_app_name" translatable="false">Al Amal S02</string>
     <!-- region etape4 -->
     <string-array name="s02_postes">
         <item>Poste 1 (fenêtre)</item>
