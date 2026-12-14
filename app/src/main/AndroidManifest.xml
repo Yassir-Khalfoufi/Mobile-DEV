@@ -39,10 +39,7 @@
             android:exported="true"
             android:label="@string/label_tp">
             <!-- (le bloc intent-filter MAIN / LAUNCHER se colle ici) -->
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
+
         </activity>
 
 
@@ -60,14 +57,22 @@
             android:name=".tp.s02.MainActivity"
             android:exported="true"
             android:label="TP S02"
-            android:theme="@style/tp02_Theme.TPS02" />
+            android:theme="@style/tp02_Theme.TPS02">
+
+       </activity>
+
 
         <!-- TP S03 -->
         <activity
             android:name=".tp.s03.MainActivity"
             android:exported="true"
             android:label="TP S03"
-            android:theme="@style/tp03_Theme.TPS03" />
+            android:theme="@style/tp03_Theme.TPS03">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
 
         <!-- TP S04 -->
         <activity

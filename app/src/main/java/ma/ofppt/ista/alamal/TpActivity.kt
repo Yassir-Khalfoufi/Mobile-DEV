@@ -13,7 +13,6 @@ class TpActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_menu)
-        val edtNom = findViewById<EditText>(R.id.edtNom)
+//        val edtNom = findViewById<EditText>(R.id.edtNom)
         }
     }
-}
