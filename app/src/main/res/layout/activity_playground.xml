@@ -6,6 +6,15 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     tools:context=".PlaygroundActivity">
+    <!-- Étape 1 — une COLONNE (vertical) qui contient deux LIGNES (horizontal) : label + champ -->
+    <!-- NOUVEAU orientation="vertical" : les enfants sont empilés en colonne -->
+    <!-- orientation="horizontal" : les enfants sont côte à côte (une ligne) -->
+    <!-- gravity="center_vertical" : le CONTENU de la ligne est centré en hauteur -->
+    <!-- minEms="5" : largeur mini de 5 lettres « M » : les 2 labels ont la même largeur -->
+    <!-- layout_width="0dp" ne veut pas dire « largeur zéro » : avec layout_weight="1", -->
+    <!-- la vue prend TOUTE la place qui reste dans la ligne, après le label -->
+    <!-- hint : texte gris affiché quand le champ est vide (ce n'est pas une valeur) -->
+    <!-- inputType : choisit le clavier (textPersonName = nom, number = chiffres) -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
