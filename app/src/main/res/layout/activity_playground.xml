@@ -3,74 +3,43 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:gravity="center"
+    android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="24dp"
-    tools:context=".tp.s03.MainActivity">
-    <!-- Étape 8 — quelle vue a le focus ? -->
+    tools:context=".PlaygroundActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Fiche client"
-            android:textColor="@color/tp03_vert_alamal"
-            android:textSize="24sp"
-            android:textStyle="bold" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Remplissez les champs dans l'ordre (touche Entrer)"
-            android:contentDescription="Remplissez les champs dans l'ordre"
-            android:textSize="19sp" />
+            android:minEms="5"
+            android:text="Client :"
+            android:textSize="20sp" />
         <EditText
-            android:id="@+id/edtNom"
-            android:layout_width="match_parent"
+            android:id="@+id/saisie_client"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:hint="Nom et Prénom"
-            android:contentDescription="Nom et Prénom"
-            android:drawableLeft="@drawable/tp03_ic_personne"
-            android:drawablePadding="12dp"
+            android:hint="Saïd"
             android:inputType="textPersonName"
-            android:textSize="22sp" />
-        <EditText
-            android:id="@+id/edtCin"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:drawableLeft="@drawable/tp03_ic_cin"
-            android:drawablePadding="12dp"
-            android:hint="CIN (ex : AB123456)"
-            android:inputType="text"
-            android:textSize="22sp" />
-        <EditText
-            android:id="@+id/edtTel"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:drawableLeft="@drawable/tp03_ic_telephone"
-            android:drawablePadding="12dp"
-            android:hint="Téléphone (10 Chiffres)"
-            android:inputType="phone"
-            android:textSize="22sp" />
-        <EditText
-            android:id="@+id/edtMdp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:drawableLeft="@drawable/tp03_ic_cadenas"
-            android:drawablePadding="12dp"
-            android:hint="Mot de passe (6 caractères min)"
-            android:inputType="text"
-            android:textSize="22sp" />
-        <Button
-            android:id="@+id/btnEnrg"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:drawableLeft="@drawable/tp03_ic_valider"
-            android:text="Enregistrer"
-            android:textSize="22sp"/>
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
         <TextView
-            android:id="@+id/txtInfo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:focusable="false"
-            android:textSize="22sp" />
-
- </LinearLayout>
+            android:minEms="5"
+            android:text="Poste :"
+            android:textSize="20sp" />
+        <EditText
+            android:id="@+id/saisie_poste"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="4"
+            android:inputType="number"
+            android:textSize="20sp" />
+    </LinearLayout>
+</LinearLayout>
