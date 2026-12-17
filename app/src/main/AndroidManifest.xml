@@ -45,6 +45,10 @@
 
         </activity>
 
+        <activity
+            android:name="DetailPosteActivity"
+            android:label="Detail de Poste"
+            />
 
         <!-- ═════════════ TP : un écran vide par écran à réaliser (tp/sNN) ═════════════ -->
 

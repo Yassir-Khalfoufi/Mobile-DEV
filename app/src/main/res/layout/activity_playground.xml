@@ -6,7 +6,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".PlaygroundActivity">
-
     <!-- Étape 2 — Guideline à 35 %, champs en 0dp, labels sur la ligne de base, chaîne de 3 boutons -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -26,83 +25,100 @@
         <!-- NOUVEAU layout_width="0dp" ne veut pas dire « largeur zéro » : -->
         <!-- c'est MATCH_CONSTRAINT, la vue s'étire entre ses contraintes Start et End -->
         <!-- (ici : de la Guideline jusqu'au bord droit du parent) -->
+        <!-- Étape 1 — un bouton : clic court = réserver, appui long = annuler -->
         <EditText
-            android:id="@+id/saisie_client"
-            android:layout_width="0dp"
+            android:id="@+id/saisieClient"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Anouar"
-            android:textSize="20sp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="@id/repere"
-            app:layout_constraintTop_toTopOf="parent" />
-
-        <!-- NOUVEAU constraintBaseline_toBaselineOf : le texte du label est sur la même -->
-        <!-- ligne d'écriture que le texte du champ (alignement parfait) -->
-        <TextView
-            android:id="@+id/label_client"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Client :"
-            android:textSize="20sp"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintBaseline_toBaselineOf="@id/saisie_client" />
-        <!-- a completer-->
-        <EditText
-            android:id="@+id/saisie_poste"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:hint="9"
-            android:inputType="number"
-            android:textSize="20sp"
-            app:layout_constraintStart_toStartOf="@id/repere"
-            app:layout_constraintTop_toBottomOf="@id/saisie_client"
-            app:layout_constraintEnd_toEndOf="parent"
-            />
-        <!--a completer-->
-        <TextView
-            android:id="@+id/label_poste"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Poste n° :"
-            app:layout_constraintTop_toBottomOf="@id/label_client"
-            app:layout_constraintBaseline_toBaselineOf="@id/saisie_poste"
+            android:hint="Nom du client"
+            android:inputType="textPersonName"
+            app:layout_constraintTop_toTopOf="parent"
             android:textSize="20sp" />
-        <!-- NOUVEAU chaîne : chaque bouton s'attache à son voisin (toStartOf / toEndOf) -->
-        <!-- 0dp + constraintHorizontal_weight="1" : les 3 boutons se partagent la largeur -->
-        <Button
-            android:id="@+id/bouton_internet"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:text="Internet"
-            app:layout_goneMarginTop="10dp"
-            app:layout_constraintHorizontal_weight="1"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintEnd_toStartOf="@id/bouton_jeux"
-            app:layout_constraintTop_toBottomOf="@id/label_poste"
-            />
 
-        <!-- constraintTop_toTopOf="@id/bouton_internet" : même hauteur que le 1er bouton -->
         <Button
-            android:id="@+id/bouton_jeux"
-            android:layout_width="0dp"
+            android:id="@+id/btnDetail"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:text="Jeux"
-            app:layout_constraintHorizontal_weight="1"
-            app:layout_constraintStart_toEndOf="@id/bouton_internet"
-            app:layout_constraintEnd_toStartOf="@id/bouton_scan"
-            app:layout_constraintTop_toTopOf="@id/bouton_internet" />
-        <Button
-            android:id="@+id/bouton_scan"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:text="Scan"
-            app:layout_constraintHorizontal_weight="1"
-            app:layout_constraintStart_toEndOf="@id/bouton_jeux"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="@id/bouton_internet" />
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@+id/saisieClient"
+            android:text="Réserver le poste 5 →" />
+
+        <!--        <EditText-->
+<!--            android:id="@+id/saisie_client"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:hint="Anouar"-->
+<!--            android:textSize="20sp"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="@id/repere"-->
+<!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--        &lt;!&ndash; NOUVEAU constraintBaseline_toBaselineOf : le texte du label est sur la même &ndash;&gt;-->
+<!--        &lt;!&ndash; ligne d'écriture que le texte du champ (alignement parfait) &ndash;&gt;-->
+<!--        <TextView-->
+<!--            android:id="@+id/label_client"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Client :"-->
+<!--            android:textSize="20sp"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintBaseline_toBaselineOf="@id/saisie_client" />-->
+<!--        &lt;!&ndash; a completer&ndash;&gt;-->
+<!--        <EditText-->
+<!--            android:id="@+id/saisie_poste"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:hint="9"-->
+<!--            android:inputType="number"-->
+<!--            android:textSize="20sp"-->
+<!--            app:layout_constraintStart_toStartOf="@id/repere"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/saisie_client"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            />-->
+<!--        &lt;!&ndash;a completer&ndash;&gt;-->
+<!--        <TextView-->
+<!--            android:id="@+id/label_poste"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Poste n° :"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/label_client"-->
+<!--            app:layout_constraintBaseline_toBaselineOf="@id/saisie_poste"-->
+<!--            android:textSize="20sp" />-->
+<!--        &lt;!&ndash; NOUVEAU chaîne : chaque bouton s'attache à son voisin (toStartOf / toEndOf) &ndash;&gt;-->
+<!--        &lt;!&ndash; 0dp + constraintHorizontal_weight="1" : les 3 boutons se partagent la largeur &ndash;&gt;-->
+<!--        <Button-->
+<!--            android:id="@+id/bouton_internet"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="24dp"-->
+<!--            android:text="Internet"-->
+<!--            app:layout_goneMarginTop="10dp"-->
+<!--            app:layout_constraintHorizontal_weight="1"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintEnd_toStartOf="@id/bouton_jeux"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/label_poste"-->
+<!--            />-->
+<!--        &lt;!&ndash; constraintTop_toTopOf="@id/bouton_internet" : même hauteur que le 1er bouton &ndash;&gt;-->
+<!--        <Button-->
+<!--            android:id="@+id/bouton_jeux"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginStart="8dp"-->
+<!--            android:text="Jeux"-->
+<!--            app:layout_constraintHorizontal_weight="1"-->
+<!--            app:layout_constraintStart_toEndOf="@id/bouton_internet"-->
+<!--            app:layout_constraintEnd_toStartOf="@id/bouton_scan"-->
+<!--            app:layout_constraintTop_toTopOf="@id/bouton_internet" />-->
+<!--        <Button-->
+<!--            android:id="@+id/bouton_scan"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginStart="8dp"-->
+<!--            android:text="Scan"-->
+<!--            app:layout_constraintHorizontal_weight="1"-->
+<!--            app:layout_constraintStart_toEndOf="@id/bouton_jeux"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="@id/bouton_internet" />-->
     </androidx.constraintlayout.widget.ConstraintLayout>
-
 </androidx.constraintlayout.widget.ConstraintLayout>
