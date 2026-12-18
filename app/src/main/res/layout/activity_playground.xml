@@ -5,10 +5,61 @@
     android:gravity="center"
     android:orientation="vertical"
     android:padding="24dp">
+<!--    <FrameLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="250dp">-->
+<!--        <ImageView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:src="@drawable/s07_fond_banniere"/>-->
+<!--        <ImageView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:src="@drawable/s07_ic_poste"/>-->
+<!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="CyberCafe Al Amal"-->
+<!--            android:textColor="@color/s07_white"-->
+<!--            android:layout_gravity="bottom|center_horizontal"-->
+<!--            android:textSize="30sp"/>-->
+<!--    </FrameLayout>-->
+<!--    <TextView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="20dp"-->
+<!--        android:text="les 3 vues sont en haau et a gauche, le titre recouvre le logo"-->
+<!--        android:textSize="18sp"/>-->
+    <!--    Notion de tableau-->
+<!--    <TableLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:stretchColumns="0">-->
+<!--        <TableRow-->
+<!--            android:background="@color/s07_vert_clair"-->
+<!--            android:paddingVertical="10dp">-->
 
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/listPostes"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+<!--            <TextView android:text="Service" android:textStyle="bold" />-->
+<!--            <TextView android:text="Prix" android:textStyle="bold" />-->
+<!--        </TableRow>-->
+<!--        <TableRow-->
+<!--            android:paddingVertical="10dp">-->
+
+<!--            <TextView android:text="Internet (1h )"/>-->
+<!--            <TextView android:text="5 DH"/>-->
+<!--        </TableRow>-->
+<!--        <TableRow-->
+<!--            android:paddingVertical="10dp">-->
+
+<!--            <TextView android:text="Impression"/>-->
+<!--            <TextView android:text="1 DH"/>-->
+<!--        </TableRow>-->
+<!--        <TableRow-->
+<!--            android:paddingVertical="10dp">-->
+
+<!--            <TextView android:text="Jeux en ligne"/>-->
+<!--            <TextView android:text="10 DH"/>-->
+<!--        </TableRow>-->
+<!--    </TableLayout>-->
 
 </LinearLayout>
