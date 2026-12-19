@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CYCLE DE VIE D'UNE ACTIVITY"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="20dp"/>
+
+    <TextView
+        android:id="@+id/txtEtat"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:text="Bienvenue dans l'application"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:background="#DDEEFF"
+        android:padding="15dp"/>
+
+    <Button
+        android:id="@+id/btnTester"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tester l'application"
+        android:layout_marginTop="25dp"/>
+
+    <Button
+        android:id="@+id/btnDeuxieme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ouvrir deuxième Activity"
+        android:layout_marginTop="15dp"/>
+
+</LinearLayout>
